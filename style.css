@@ -1,0 +1,22 @@
+body{
+    margin: 0;
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+.card{
+    text-align: center;
+    width: 350px;
+    background-color: rgb(71, 12, 126);
+    box-shadow: 10px 10px #00000060;
+    padding-bottom: 30px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.banner{
+    background: linear-gradient(45deg,#7495,#5346);
+    height: 100px;
+}
